@@ -692,7 +692,8 @@
 			(position = "absolute")
 			(bind top "dragY")
 			(bind left "dragX")
-			(width = 150px)
+			# NO width here: this box must shrink-wrap the scaled block below, or the drag clamp gets
+			# the pre-scale width.
 			# NO pivot -- top-left origin, as legacy.  A stored position is an ORIGIN, so a pivot change
 			# re-reads the folded legacy TTaroMinimapRadarWarning_positionX/Y at a different corner and
 			# moves every migrated panel by its own width/height.
@@ -702,25 +703,27 @@
 			# 100%/100% pivot, so its migrated positions keep their meaning.
 		)
 
+		# Full-size transparent drag surface.  It sits BESIDE the scaled block, never inside it:
+		# $globalLayoutBounds never sees a node's own or an ancestor's scaleX, but this box shrinks to
+		# the scaled footprint, so the drag clamp gets the drawn size.  Declared FIRST so
+		# TT_DRAGGABLE's signifier stays behind the content (zindex does not cross a block boundary).
+		# hitTest follows the lock: the macro gates the drag writes and the signifier, but only
+		# dropping hitTest here suppresses the drag-hint tooltip too.
+		(block
+			(class $FullsizeAbsolute)
+			(style
+				(backgroundColor = 0x00FFFFFF)
+				(bind hitTest "!isDragDropDisabled")
+			)
+			(macro TT_DRAGGABLE _fullKey="'ttaro.minimap.radarWarning.position'" _isDragEnabled="!isDragDropDisabled")
+		)
+
 		(block
 			(style
-				(width = 100%)
+				(width = 150px)
 				(align = "middle|center")
 				(bind scaleX "scale")
 				(bind scaleY "scale")
-			)
-
-			# Full-size transparent drag surface.  MUST stay declared BEFORE the content block below --
-			# that document order is what keeps TT_DRAGGABLE's signifier behind it (zindex does not
-			# cross a block boundary).  hitTest follows the lock: the macro gates the drag writes and
-			# the signifier, but only dropping hitTest here suppresses the drag-hint tooltip too.
-			(block
-				(class $FullsizeAbsolute)
-				(style
-					(backgroundColor = 0x00FFFFFF)
-					(bind hitTest "!isDragDropDisabled")
-				)
-				(macro TT_DRAGGABLE _fullKey="'ttaro.minimap.radarWarning.position'" _isDragEnabled="!isDragDropDisabled")
 			)
 
 			(block
