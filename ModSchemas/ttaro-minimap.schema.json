@@ -36,6 +36,9 @@
           ]
         },
         {
+          "kind": "divider"
+        },
+        {
           "kind": "setting",
           "control": "toggle",
           "key": "minimap.disableDragDrop",
@@ -1297,6 +1300,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.visibilitySmoke.self.lineStyle",
@@ -1377,6 +1383,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.visibilitySmoke.self.fillAlpha",
@@ -1411,6 +1420,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -1855,6 +1867,9 @@
                   "optionStyle": "CUSTOM_TEXT"
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.visibilitySea.self.lineStyle",
@@ -1907,6 +1922,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.visibilitySea.self.fillAlpha",
@@ -1919,6 +1937,9 @@
                   "max": 1,
                   "step": 0.01,
                   "decimals": 2
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -1963,6 +1984,9 @@
                     }
                   ],
                   "optionStyle": "KEY"
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -2151,6 +2175,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.visibilitySea.ally.lineStyle",
@@ -2217,6 +2244,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.visibilitySea.ally.fillAlpha",
@@ -2244,6 +2274,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -2303,6 +2336,9 @@
                     }
                   ],
                   "optionStyle": "KEY"
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -2490,6 +2526,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.visibilitySea.enemy.sectorAngle",
@@ -2518,6 +2557,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -2586,6 +2628,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.visibilitySea.enemy.fillAlpha",
@@ -2613,6 +2658,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -2682,6 +2730,9 @@
                   "optionStyle": "CUSTOM_TEXT"
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.visibilityAir.self.lineStyle",
@@ -2734,6 +2785,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.visibilityAir.self.fillAlpha",
@@ -2746,6 +2800,9 @@
                   "max": 1,
                   "step": 0.01,
                   "decimals": 2
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -2790,6 +2847,9 @@
                     }
                   ],
                   "optionStyle": "KEY"
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -2978,6 +3038,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.visibilityAir.ally.lineStyle",
@@ -3044,6 +3107,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.visibilityAir.ally.fillAlpha",
@@ -3071,6 +3137,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -3130,6 +3199,9 @@
                     }
                   ],
                   "optionStyle": "KEY"
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -3317,6 +3389,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.visibilityAir.enemy.sectorAngle",
@@ -3345,6 +3420,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -3413,6 +3491,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.visibilityAir.enemy.fillAlpha",
@@ -3440,6 +3521,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -3509,6 +3593,9 @@
                   "optionStyle": "CUSTOM_TEXT"
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.primaryWeapon.self.lineStyle",
@@ -3561,6 +3648,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.primaryWeapon.self.fillAlpha",
@@ -3573,6 +3663,9 @@
                   "max": 1,
                   "step": 0.01,
                   "decimals": 2
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -3617,6 +3710,9 @@
                     }
                   ],
                   "optionStyle": "KEY"
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -3805,6 +3901,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.primaryWeapon.ally.lineStyle",
@@ -3871,6 +3970,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.primaryWeapon.ally.fillAlpha",
@@ -3898,6 +4000,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -3957,6 +4062,9 @@
                     }
                   ],
                   "optionStyle": "KEY"
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -4144,6 +4252,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.primaryWeapon.enemy.sectorAngle",
@@ -4172,6 +4283,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -4240,6 +4354,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.primaryWeapon.enemy.fillAlpha",
@@ -4267,6 +4384,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -4336,6 +4456,9 @@
                   "optionStyle": "CUSTOM_TEXT"
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.atba.self.lineStyle",
@@ -4388,6 +4511,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.atba.self.fillAlpha",
@@ -4400,6 +4526,9 @@
                   "max": 1,
                   "step": 0.01,
                   "decimals": 2
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -4444,6 +4573,9 @@
                     }
                   ],
                   "optionStyle": "KEY"
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -4632,6 +4764,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.atba.ally.lineStyle",
@@ -4698,6 +4833,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.atba.ally.fillAlpha",
@@ -4725,6 +4863,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -4784,6 +4925,9 @@
                     }
                   ],
                   "optionStyle": "KEY"
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -4971,6 +5115,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.atba.enemy.sectorAngle",
@@ -4999,6 +5146,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -5067,6 +5217,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.atba.enemy.fillAlpha",
@@ -5094,6 +5247,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -5163,6 +5319,9 @@
                   "optionStyle": "CUSTOM_TEXT"
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.torpedo.self.lineStyle",
@@ -5215,6 +5374,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.torpedo.self.fillAlpha",
@@ -5227,6 +5389,9 @@
                   "max": 1,
                   "step": 0.01,
                   "decimals": 2
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -5271,6 +5436,9 @@
                     }
                   ],
                   "optionStyle": "KEY"
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -5459,6 +5627,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.torpedo.ally.lineStyle",
@@ -5525,6 +5696,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.torpedo.ally.fillAlpha",
@@ -5552,6 +5726,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -5611,6 +5788,9 @@
                     }
                   ],
                   "optionStyle": "KEY"
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -5798,6 +5978,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.torpedo.enemy.sectorAngle",
@@ -5826,6 +6009,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -5894,6 +6080,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.torpedo.enemy.fillAlpha",
@@ -5921,6 +6110,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -5990,6 +6182,9 @@
                   "optionStyle": "CUSTOM_TEXT"
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.airSupport.self.lineStyle",
@@ -6042,6 +6237,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.airSupport.self.fillAlpha",
@@ -6054,6 +6252,9 @@
                   "max": 1,
                   "step": 0.01,
                   "decimals": 2
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -6098,6 +6299,9 @@
                     }
                   ],
                   "optionStyle": "KEY"
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -6286,6 +6490,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.airSupport.ally.lineStyle",
@@ -6352,6 +6559,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.airSupport.ally.fillAlpha",
@@ -6379,6 +6589,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -6438,6 +6651,9 @@
                     }
                   ],
                   "optionStyle": "KEY"
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -6625,6 +6841,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.airSupport.enemy.sectorAngle",
@@ -6653,6 +6872,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -6721,6 +6943,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.airSupport.enemy.fillAlpha",
@@ -6748,6 +6973,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -6817,6 +7045,9 @@
                   "optionStyle": "CUSTOM_TEXT"
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.antiAir.self.lineStyle",
@@ -6869,6 +7100,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.antiAir.self.fillAlpha",
@@ -6881,6 +7115,9 @@
                   "max": 1,
                   "step": 0.01,
                   "decimals": 2
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -7278,6 +7515,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.antiAir.enemy.radiusOffset",
@@ -7304,6 +7544,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -7370,6 +7613,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.antiAir.enemy.fillAlpha",
@@ -7396,6 +7642,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -7464,6 +7713,9 @@
                   "optionStyle": "CUSTOM_TEXT"
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.radar.self.lineStyle",
@@ -7516,6 +7768,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.radar.self.fillAlpha",
@@ -7528,6 +7783,9 @@
                   "max": 1,
                   "step": 0.01,
                   "decimals": 2
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -7583,6 +7841,9 @@
                         "text": "IDS_TT_HINT_ALLY_CONSUMABLES_ONLY"
                       },
                       "default": false
+                    },
+                    {
+                      "kind": "divider"
                     }
                   ]
                 },
@@ -7865,6 +8126,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.radar.ally.fillAlpha",
@@ -7899,6 +8163,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -7965,6 +8232,9 @@
                     }
                   ],
                   "optionStyle": "KEY"
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -8152,6 +8422,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.radar.enemy.sectorAngle",
@@ -8180,6 +8453,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -8248,6 +8524,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.radar.enemy.fillAlpha",
@@ -8275,6 +8554,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -8344,6 +8626,9 @@
                   "optionStyle": "CUSTOM_TEXT"
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.hydro.self.lineStyle",
@@ -8396,6 +8681,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.hydro.self.fillAlpha",
@@ -8408,6 +8696,9 @@
                   "max": 1,
                   "step": 0.01,
                   "decimals": 2
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -8463,6 +8754,9 @@
                         "text": "IDS_TT_HINT_ALLY_CONSUMABLES_ONLY"
                       },
                       "default": false
+                    },
+                    {
+                      "kind": "divider"
                     }
                   ]
                 },
@@ -8745,6 +9039,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.hydro.ally.fillAlpha",
@@ -8779,6 +9076,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -8845,6 +9145,9 @@
                     }
                   ],
                   "optionStyle": "KEY"
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -9032,6 +9335,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.hydro.enemy.sectorAngle",
@@ -9060,6 +9366,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -9128,6 +9437,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.hydro.enemy.fillAlpha",
@@ -9155,6 +9467,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -9224,6 +9539,9 @@
                   "optionStyle": "CUSTOM_TEXT"
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.subRadar.self.lineStyle",
@@ -9276,6 +9594,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.subRadar.self.fillAlpha",
@@ -9288,6 +9609,9 @@
                   "max": 1,
                   "step": 0.01,
                   "decimals": 2
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -9343,6 +9667,9 @@
                         "text": "IDS_TT_HINT_ALLY_CONSUMABLES_ONLY"
                       },
                       "default": false
+                    },
+                    {
+                      "kind": "divider"
                     }
                   ]
                 },
@@ -9625,6 +9952,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.subRadar.ally.fillAlpha",
@@ -9659,6 +9989,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -9725,6 +10058,9 @@
                     }
                   ],
                   "optionStyle": "KEY"
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -9912,6 +10248,9 @@
                   ]
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.subRadar.enemy.sectorAngle",
@@ -9940,6 +10279,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -10008,6 +10350,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.subRadar.enemy.fillAlpha",
@@ -10035,6 +10380,9 @@
                       }
                     ]
                   }
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -10104,6 +10452,9 @@
                   "optionStyle": "CUSTOM_TEXT"
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.hydrophone.self.lineStyle",
@@ -10156,6 +10507,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.hydrophone.self.fillAlpha",
@@ -10168,6 +10522,9 @@
                   "max": 1,
                   "step": 0.01,
                   "decimals": 2
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
@@ -11009,6 +11366,9 @@
                   "optionStyle": "CUSTOM_TEXT"
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "dropdown",
                   "key": "minimap.rangeCircle.pinger.self.lineStyle",
@@ -11061,6 +11421,9 @@
                   }
                 },
                 {
+                  "kind": "divider"
+                },
+                {
                   "kind": "setting",
                   "control": "slider",
                   "key": "minimap.rangeCircle.pinger.self.fillAlpha",
@@ -11073,6 +11436,9 @@
                   "max": 1,
                   "step": 0.01,
                   "decimals": 2
+                },
+                {
+                  "kind": "divider"
                 },
                 {
                   "kind": "setting",
